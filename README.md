@@ -111,8 +111,4 @@ Seluruh proses analisis dan pemodelan dilakukan dalam bentuk Jupyter Notebook ya
 
 Notebook dapat dijalankan langsung tanpa proses deployment tambahan.
 
----
 
-Jika dijalankan secara lokal, install dependensi dengan perintah:
-```bash
-pip install -r requirements.txt
